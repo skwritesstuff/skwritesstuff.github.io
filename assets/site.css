@@ -61,7 +61,10 @@ h1::after{content:"";display:block;width:96px;height:4px;margin-top:28px;backgro
 .button.primary:hover{background:var(--ink);border-color:var(--ink)}
 
 .site-footer{border-top:1px solid var(--line);color:var(--caption);font-size:15px}
-.site-footer p{margin:0;padding-block:22px}
+.site-footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 32px;padding-block:18px}
+.site-footer p{margin:0}
+.site-footer nav{display:flex;gap:28px}
+.site-footer nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:16px}
 
 @media(max-width:940px){
   .card:first-child{flex-direction:column}

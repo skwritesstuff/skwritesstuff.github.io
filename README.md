@@ -10,7 +10,7 @@ The hub page for three free, browser-based AI tools.
 | --- | --- | --- |
 | [Enterprise AI Consumption Forecaster](https://skwritesstuff.github.io/enterprise-ai-consumption-forecaster/) | Annual commit drawdowns, usage spikes, model routing/caching and mid-term restructures for enterprise AI deals. | [enterprise-ai-consumption-forecaster](https://github.com/skwritesstuff/enterprise-ai-consumption-forecaster) |
 | [Token Pruning & Latency Simulator](https://skwritesstuff.github.io/token-pruning-sandbox/) | Multimodal video-AI latency, VRAM and FP16/INT8/FP4 quantization trade-offs. Not live GPU benchmarks. | [token-pruning-sandbox](https://github.com/skwritesstuff/token-pruning-sandbox) |
-| [School or Work](https://skwritesstuff.github.io/school-or-work/) | Browser-only decision matrix and opportunity-cost calculator comparing graduate programs against enterprise AI roles. | [school-or-work](https://github.com/skwritesstuff/school-or-work) |
+| [School or Work](https://skwritesstuff.github.io/school-or-work/) | Decision matrix and opportunity-cost calculator comparing graduate programs against enterprise AI roles. | [school-or-work](https://github.com/skwritesstuff/school-or-work) |
 
 ## Files
 
