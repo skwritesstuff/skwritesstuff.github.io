@@ -19,6 +19,9 @@ The hub page for three free, browser-based AI tools.
 | `index.html` | The whole page |
 | `assets/site.css` | Evergreen brand colors, type and layout |
 | `assets/fonts/` | Poppins, IBM Plex Sans and Epilogue, bundled under the SIL Open Font License |
+| `assets/lockup.svg`, `assets/favicon.svg`, `assets/apple-touch-icon.png` | seamus.online logo and icons, from the brand kit |
+| `assets/waves.svg` | The brand's three Evergreen waves |
+| `assets/art/` | Each tool's social image, used on its card |
 | `assets/og-preview.png` | 1200×630 social preview |
 | `CNAME` | Records the custom domain |
 | `.github/workflows/pages.yml` | Deploys the repository root to GitHub Pages |
